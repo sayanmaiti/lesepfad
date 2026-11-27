@@ -1,20 +1,28 @@
 import { Link } from 'react-router-dom';
 import { LEVELS, LEVEL_INFO, lessonsFor, unitsFor } from '../content';
-import { PASS_MARK, levelState, useProgress, useUnlockAll } from '../store';
+import { PASS_MARK, levelState, useProgress, useSync, useUnlockAll } from '../store';
 import { LockIcon } from '../ui';
 
 export default function Home() {
   const { progress } = useProgress();
   const [unlockAll, setUnlockAll] = useUnlockAll();
+  const sync = useSync();
   const states = LEVELS.map((lv) => ({ lv, ...levelState(lv, progress, unlockAll) }));
   const current = [...states].reverse().find((s) => s.unlocked && s.passed < s.total) ?? states[0];
   const next = lessonsFor(current.lv).find((l) => (progress[l.id] ?? 0) < PASS_MARK) ?? lessonsFor(current.lv)[0];
 
   return (
     <div className="stack">
-      <header>
-        <p className="muted small">Lesepfad</p>
-        <h1>Your reading path</h1>
+      <header className="row between bottom">
+        <div>
+          <p className="muted small">Lesepfad</p>
+          <h1>Your reading path</h1>
+        </div>
+        {sync.status !== 'off' && (
+          <Link to="/account" className={'sync-chip' + (sync.session ? ' sync-on' : '')}>
+            {sync.session ? (sync.status === 'error' ? 'Sync issue' : 'Synced') : 'Sign in to sync'}
+          </Link>
+        )}
       </header>
 
       {next && (

@@ -124,3 +124,7 @@ p { margin: 0; }
 .headlines li.used { color: var(--muted); text-decoration: line-through; }
 .exam-text { line-height: 1.6; color: var(--ink2); }
 .select { min-height: 46px; border-radius: 12px; border: 2px solid var(--line); background: #fff; padding: 0 10px; font-size: 14px; }
+
+.input { width: 100%; min-height: 46px; border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; background: #fff; font-size: 16px; }
+.sync-chip { font-size: 13px; font-weight: 600; text-decoration: none; padding: 10px 12px; border-radius: 999px; background: var(--blue-l); color: var(--blue-d); white-space: nowrap; }
+.sync-chip.sync-on { background: var(--green-l); color: var(--green-d); }
