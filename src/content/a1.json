@@ -1,0 +1,68 @@
+[
+  {
+    "id": "a1-familie-1",
+    "level": "A1",
+    "unit": "Ich und meine Familie",
+    "title": "Das ist meine Familie",
+    "genre": "Alltag",
+    "minutes": 2,
+    "paragraphs": [
+      "Ich heiße Jonas und wohne in Hamburg. Ich habe eine Schwester. Sie heißt Mia und ist zwölf Jahre alt. Meine Eltern arbeiten beide.",
+      "Mein Vater ist Busfahrer, meine Mutter ist Ärztin. Am Wochenende besuchen wir oft meine Oma. Sie wohnt auf dem Land und hat einen großen Garten."
+    ],
+    "glossary": [
+      { "match": "Schwester", "lemma": "die Schwester", "pos": "Nomen · f", "en": "sister" },
+      { "match": "Eltern", "lemma": "die Eltern", "pos": "Nomen · Pl.", "en": "parents" },
+      { "match": "auf dem Land", "lemma": "auf dem Land", "pos": "Ausdruck", "en": "in the countryside" }
+    ],
+    "questions": [
+      { "type": "rf", "text": "Jonas hat einen Bruder.", "answer": false, "why": "„Ich habe eine Schwester.“" },
+      { "type": "rf", "text": "Die Mutter von Jonas ist Ärztin.", "answer": true, "why": "„Meine Mutter ist Ärztin.“" },
+      { "type": "rf", "text": "Die Oma wohnt in Hamburg.", "answer": false, "why": "Sie wohnt auf dem Land." }
+    ]
+  },
+  {
+    "id": "a1-wohnung-1",
+    "level": "A1",
+    "unit": "Meine Wohnung",
+    "title": "Eine kleine Wohnung",
+    "genre": "Anzeige",
+    "minutes": 2,
+    "paragraphs": [
+      "Ich suche eine Mitbewohnerin! Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad. Sie ist im dritten Stock, aber es gibt einen Aufzug.",
+      "Die Miete ist 380 Euro im Monat. Der Bahnhof ist nur fünf Minuten entfernt. Rufen Sie mich am Abend an: Anna, 0176 123456."
+    ],
+    "glossary": [
+      { "match": "Mitbewohnerin", "lemma": "die Mitbewohnerin", "pos": "Nomen · f", "en": "(female) flatmate" },
+      { "match": "Aufzug", "lemma": "der Aufzug", "pos": "Nomen · m", "en": "lift, elevator" },
+      { "match": "Miete", "lemma": "die Miete", "pos": "Nomen · f", "en": "rent" }
+    ],
+    "questions": [
+      { "type": "rf", "text": "Die Wohnung hat drei Zimmer.", "answer": false, "why": "„Meine Wohnung hat zwei Zimmer.“" },
+      { "type": "rf", "text": "Im Haus gibt es einen Aufzug.", "answer": true, "why": "„Es gibt einen Aufzug.“" },
+      { "type": "rf", "text": "Anna möchte am Morgen telefonieren.", "answer": false, "why": "„Rufen Sie mich am Abend an.“" }
+    ]
+  },
+  {
+    "id": "a1-einkaufen-1",
+    "level": "A1",
+    "unit": "Einkaufen",
+    "title": "Einkaufen am Samstag",
+    "genre": "Alltag",
+    "minutes": 2,
+    "paragraphs": [
+      "Jeden Samstag geht Lena auf den Wochenmarkt. Der Markt ist nicht weit, nur zehn Minuten zu Fuß. Sie kauft Äpfel, Tomaten und frisches Brot. Das Brot kostet drei Euro.",
+      "Dort trinkt Lena auch einen Kaffee mit ihrer Freundin Marta. Marta arbeitet im Café am Markt. Um zwölf Uhr geht Lena nach Hause. Am Nachmittag kocht sie Suppe für ihre Familie."
+    ],
+    "glossary": [
+      { "match": "Wochenmarkt", "lemma": "der Wochenmarkt", "pos": "Nomen · m", "en": "weekly (farmers') market" },
+      { "match": "zu Fuß", "lemma": "zu Fuß", "pos": "Ausdruck", "en": "on foot" },
+      { "match": "frisches", "lemma": "frisch", "pos": "Adjektiv", "en": "fresh" }
+    ],
+    "questions": [
+      { "type": "rf", "text": "Lena geht am Sonntag auf den Markt.", "answer": false, "why": "„Jeden Samstag geht Lena auf den Wochenmarkt.“" },
+      { "type": "rf", "text": "Der Markt ist in der Nähe von Lenas Wohnung.", "answer": true, "why": "„Nur zehn Minuten zu Fuß“ bedeutet: nicht weit." },
+      { "type": "rf", "text": "Marta arbeitet im Supermarkt.", "answer": false, "why": "Marta arbeitet im Café am Markt." }
+    ]
+  }
+]

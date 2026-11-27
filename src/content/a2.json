@@ -1,0 +1,44 @@
+[
+  {
+    "id": "a2-arbeit-1",
+    "level": "A2",
+    "unit": "Arbeit",
+    "title": "Der erste Tag im neuen Job",
+    "genre": "E-Mail",
+    "minutes": 3,
+    "paragraphs": [
+      "Liebe Sophie, heute war mein erster Tag in der Bäckerei. Ich musste schon um fünf Uhr aufstehen, weil wir um sechs öffnen. Am Anfang war ich sehr nervös, aber meine Kollegen waren alle freundlich.",
+      "Mein Chef hat mir gezeigt, wie die Kasse funktioniert. Mittags hatte ich eine halbe Stunde Pause. Leider habe ich mein Handy zu Hause vergessen, deshalb schreibe ich dir erst jetzt. Bis bald, Tom"
+    ],
+    "glossary": [
+      { "match": "Bäckerei", "lemma": "die Bäckerei", "pos": "Nomen · f", "en": "bakery" },
+      { "match": "nervös", "lemma": "nervös", "pos": "Adjektiv", "en": "nervous" },
+      { "match": "Kasse", "lemma": "die Kasse", "pos": "Nomen · f", "en": "till, cash register" }
+    ],
+    "questions": [
+      { "type": "rf", "text": "Die Bäckerei öffnet um fünf Uhr.", "answer": false, "why": "Tom steht um fünf auf; die Bäckerei öffnet um sechs." },
+      { "type": "mc", "text": "Warum schreibt Tom erst am Abend?", "options": ["Er hatte keine Pause.", "Er hatte sein Handy nicht dabei.", "Sophie hat nicht geantwortet."], "answer": 1, "why": "„Leider habe ich mein Handy zu Hause vergessen.“" }
+    ]
+  },
+  {
+    "id": "a2-arzt-1",
+    "level": "A2",
+    "unit": "Gesundheit",
+    "title": "Ein Termin beim Arzt",
+    "genre": "Hinweis",
+    "minutes": 3,
+    "paragraphs": [
+      "Liebe Patientinnen und Patienten, unsere Praxis ist vom 23. bis 31. Dezember geschlossen. In dringenden Fällen gehen Sie bitte zur Vertretung: Dr. Hoffmann, Bergstraße 12.",
+      "Rezepte können Sie bis zum 22. Dezember abholen. Bitte bringen Sie Ihre Versichertenkarte mit. Ab dem 2. Januar sind wir wieder zu den normalen Zeiten für Sie da."
+    ],
+    "glossary": [
+      { "match": "dringenden Fällen", "lemma": "der dringende Fall", "pos": "Ausdruck", "en": "urgent cases" },
+      { "match": "Vertretung", "lemma": "die Vertretung", "pos": "Nomen · f", "en": "stand-in (doctor)" },
+      { "match": "Versichertenkarte", "lemma": "die Versichertenkarte", "pos": "Nomen · f", "en": "health insurance card" }
+    ],
+    "questions": [
+      { "type": "rf", "text": "Die Praxis ist über Weihnachten geschlossen.", "answer": true, "why": "Geschlossen vom 23. bis 31. Dezember." },
+      { "type": "mc", "text": "Was sollen Patienten in einem Notfall machen?", "options": ["Bis Januar warten.", "Zu Dr. Hoffmann gehen.", "Ein Rezept abholen."], "answer": 1, "why": "„In dringenden Fällen gehen Sie bitte zur Vertretung: Dr. Hoffmann.“" }
+    ]
+  }
+]

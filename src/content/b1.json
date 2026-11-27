@@ -1,0 +1,46 @@
+[
+  {
+    "id": "b1-verkehr-1",
+    "level": "B1",
+    "unit": "Stadt und Verkehr",
+    "title": "Mit dem Rad durch den Winter",
+    "genre": "Zeitungstext · telc Teil 2",
+    "minutes": 5,
+    "paragraphs": [
+      "Früher stand das Fahrrad im Winter meistens im Keller. Heute sieht man auch bei Schnee viele Menschen auf dem Weg zur Arbeit radeln. Die Stadt räumt die wichtigsten Radwege inzwischen zuerst, noch vor manchen Straßen.",
+      "Viele Firmen unterstützen den Trend: Sie bieten warme Duschen und sichere Abstellplätze an. Kritik gibt es trotzdem. Autofahrer beschweren sich, dass Nebenstraßen oft länger glatt bleiben."
+    ],
+    "glossary": [
+      { "match": "räumt", "lemma": "räumen", "pos": "Verb", "en": "to clear (snow)" },
+      { "match": "Abstellplätze", "lemma": "der Abstellplatz", "pos": "Nomen · m", "en": "parking spot (for bikes)" },
+      { "match": "glatt", "lemma": "glatt", "pos": "Adjektiv", "en": "slippery, icy" }
+    ],
+    "questions": [
+      { "type": "mc", "text": "Was macht die Stadt im Winter?", "options": ["Sie sperrt die Radwege.", "Sie räumt Radwege früher als manche Straßen.", "Sie baut neue Keller für Fahrräder."], "answer": 1, "why": "„Die Stadt räumt die wichtigsten Radwege inzwischen zuerst.“" },
+      { "type": "mc", "text": "Worüber beschweren sich Autofahrer?", "options": ["Über zu viele Radfahrer.", "Über fehlende Parkplätze.", "Über glatte Nebenstraßen."], "answer": 2, "why": "„Nebenstraßen bleiben oft länger glatt.“" }
+    ]
+  },
+  {
+    "id": "b1-arbeit-1",
+    "level": "B1",
+    "unit": "Arbeitswelt",
+    "title": "Vier Tage arbeiten, drei Tage frei",
+    "genre": "Zeitungstext · telc Teil 2",
+    "minutes": 5,
+    "paragraphs": [
+      "Eine kleine Softwarefirma in Leipzig hat vor einem Jahr die Vier-Tage-Woche eingeführt. Die Mitarbeiter arbeiten weniger Stunden, bekommen aber das gleiche Gehalt. Die Chefin war zuerst skeptisch, weil sie Angst hatte, dass Kunden länger warten müssen.",
+      "Inzwischen ist sie überzeugt: Die Leute sind seltener krank und konzentrierter bei der Arbeit. Allerdings passt das Modell nicht für jeden Beruf. In der Pflege oder im Einzelhandel wäre die Umstellung deutlich schwieriger."
+    ],
+    "glossary": [
+      { "match": "eingeführt", "lemma": "einführen", "pos": "Verb", "en": "to introduce" },
+      { "match": "Gehalt", "lemma": "das Gehalt", "pos": "Nomen · n", "en": "salary" },
+      { "match": "skeptisch", "lemma": "skeptisch", "pos": "Adjektiv", "en": "sceptical" },
+      { "match": "Umstellung", "lemma": "die Umstellung", "pos": "Nomen · f", "en": "changeover, switch" }
+    ],
+    "questions": [
+      { "type": "mc", "text": "Was ist mit dem Gehalt passiert?", "options": ["Es ist gleich geblieben.", "Es ist gesunken.", "Es ist gestiegen."], "answer": 0, "why": "„… bekommen aber das gleiche Gehalt.“" },
+      { "type": "mc", "text": "Warum war die Chefin am Anfang skeptisch?", "options": ["Sie wollte mehr Geld verdienen.", "Sie dachte, Kunden müssen länger warten.", "Die Mitarbeiter waren oft krank."], "answer": 1, "why": "„… Angst, dass Kunden länger warten müssen.“" },
+      { "type": "rf", "text": "Laut Text passt die Vier-Tage-Woche für alle Berufe.", "answer": false, "why": "„Allerdings passt das Modell nicht für jeden Beruf.“" }
+    ]
+  }
+]

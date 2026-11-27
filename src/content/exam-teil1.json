@@ -1,0 +1,27 @@
+[
+  {
+    "id": "b1-teil1-set1",
+    "title": "Übungssatz 1",
+    "minutes": 20,
+    "texts": [
+      "Früher stand das Fahrrad im Winter im Keller. Heute fahren auch bei Schnee viele Menschen mit dem Rad zur Arbeit, denn die Stadt räumt die Radwege inzwischen zuerst.",
+      "Ab März dürfen Autos in der Innenstadt nur noch zwei Stunden parken. Wer länger bleibt, muss mit einer Strafe von 30 Euro rechnen. Anwohner bekommen einen kostenlosen Ausweis.",
+      "Die Stadtbibliothek hat jetzt auch sonntags geöffnet. Besonders Familien und Studierende nutzen das neue Angebot. Am ersten Sonntag kamen fast doppelt so viele Besucher wie erwartet.",
+      "Immer mehr Restaurants bieten kleinere Portionen zu günstigeren Preisen an. So wollen sie weniger Essen wegwerfen. Die Gäste finden die Idee gut, viele bestellen danach noch einen Nachtisch.",
+      "Ein Verein in Köln sucht Menschen, die älteren Nachbarn beim Einkaufen helfen. Man braucht keine Erfahrung, nur ein bis zwei Stunden Zeit pro Woche. Die Helfer sind über die Stadt versichert."
+    ],
+    "headlines": [
+      "Neue Parkregeln im Zentrum",
+      "Radfahren auch bei Kälte beliebt",
+      "Schnee legt den Verkehr lahm",
+      "Weniger Essen im Müll",
+      "Bibliothek schließt am Wochenende",
+      "Lesen am Sonntag: großer Erfolg",
+      "Restaurants erhöhen die Preise",
+      "Ehrenamtliche Helfer gesucht",
+      "Senioren eröffnen eigenen Laden",
+      "Kostenlose Parkplätze für alle"
+    ],
+    "answers": [1, 0, 5, 3, 7]
+  }
+]
